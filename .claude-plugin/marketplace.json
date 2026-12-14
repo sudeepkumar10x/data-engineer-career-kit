@@ -1,0 +1,16 @@
+{
+  "name": "sudeepkumar10x",
+  "owner": {
+    "name": "Sudeep Kumar"
+  },
+  "metadata": {
+    "description": "Career tools for data engineers by Sudeep Kumar"
+  },
+  "plugins": [
+    {
+      "name": "data-engineer-career-kit",
+      "source": "./plugins/data-engineer-career-kit",
+      "description": "LinkedIn profile optimizer and ATS-friendly resume writer for data engineers and career switchers."
+    }
+  ]
+}
