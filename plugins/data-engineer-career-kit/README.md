@@ -80,6 +80,16 @@ Claude never edits your LinkedIn, saves a change or posts anything. You paste th
 
 Say "write my resume" and paste the job post. The resume writer picks 2 to 3 core keywords from the post, takes only the parts of your experience that match it, and writes a plain one-column resume an ATS can read: summary, skills, experience, projects, certifications. It tells you which skills the post asks for that you do not have, and never adds them for you.
 
+## About the creator
+
+Built by **Sudeep Kumar**, Data Engineering Career Mentor and founder of DataSkillsUp.ai.
+
+- LinkedIn: https://www.linkedin.com/in/sudeepkumar10x/
+- YouTube: https://youtube.com/@sudeepkumar10x
+- Website: https://dataskillsup.ai/
+
+Moving into data engineering, or want a mentor to review your profile or resume? Book a discovery call: https://topmate.io/sudeepkumar10x/new/dnbpZv8kDE
+
 ## Source of truth
 
 This plugin follows Sudeep Kumar's LinkedIn profile optimization playbook and resume writing playbook. When a playbook changes, the plugin is updated to match.
