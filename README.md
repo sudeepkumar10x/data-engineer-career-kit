@@ -12,7 +12,7 @@ Both pick 2 to 3 core keywords for your target role, read one context file you k
 ### Any Claude plan, Free included
 
 1. In Claude, open **Settings > Capabilities** and turn on **Code execution and file creation**.
-2. Download [`dist/data-engineer-career-kit-v0.4.0.zip`](dist/data-engineer-career-kit-v0.4.0.zip) from this repository.
+2. Download [`dist/data-engineer-career-kit-v0.4.1.zip`](dist/data-engineer-career-kit-v0.4.1.zip) from this repository.
 3. Open **Customize > Plugins**, click **Add**, then **Upload plugin**, and pick the zip.
 
 ### Get updates automatically
@@ -58,9 +58,22 @@ plugins/data-engineer-career-kit/
 
 More details are in the [plugin's own README](plugins/data-engineer-career-kit/README.md).
 
-## Want a mentor's eyes on it?
+## About the creator
 
-Book a discovery call: https://topmate.io/sudeepkumar10x/new/dnbpZv8kDE
+Hi, I'm **Sudeep Kumar**: Data Engineering Career Mentor, GCP Data Lead, and founder of [DataSkillsUp.ai](https://dataskillsup.ai/). I built this kit from the same playbooks I use with my mentees.
+
+**Moving into data engineering, or want a mentor to review your profile or resume?**
+[Book a discovery call](https://topmate.io/sudeepkumar10x/new/dnbpZv8kDE)
+
+**Follow and connect:**
+
+- LinkedIn: [sudeepkumar10x](https://www.linkedin.com/in/sudeepkumar10x/)
+- YouTube: [@sudeepkumar10x](https://youtube.com/@sudeepkumar10x)
+- X (Twitter): [@SudeepKumar10x](https://twitter.com/SudeepKumar10x)
+- GitHub: [sudeepkumar10x](https://github.com/sudeepkumar10x)
+- Website: [dataskillsup.ai](https://dataskillsup.ai/)
+
+If the kit helped you, star this repo and tag me on LinkedIn with your before and after.
 
 ---
 
