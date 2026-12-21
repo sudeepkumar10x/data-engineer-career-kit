@@ -1,10 +1,10 @@
 # Scoring Rubric
 
-## Score only what applies
+## Always out of 100, and ask before you score
 
-Work out the denominator first. Drop any section the person cannot act on yet, and say which ones you dropped and why.
+Every profile is scored out of 100. Before scoring, check that you have all 10 sections below. For any you cannot see, ask the person for a screenshot or the pasted text, and wait. Never assume what a section holds, and never drop a section from the total.
 
-A fresher with no job has no experience, no recommendations and little to feature. Scoring those as zeros produces a 30 out of 100 for things outside their control. Report `48 of the 70 that apply to you right now` instead.
+A section that is truly empty scores 0. A fresher with no job will lose points on experience, recommendations and Featured. Say plainly that this is expected at their stage and is not a verdict on them, and name the one fix that unlocks those points.
 
 | Section | Weight | Passes when |
 |---|---|---|

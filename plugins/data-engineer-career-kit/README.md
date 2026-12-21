@@ -35,7 +35,7 @@ You get a score and the three highest-value fixes straight away, no form to fill
 
 ## How it works
 
-**1. Score.** Every section checked against a clear test, and only the sections that apply to you. If you have no job yet, experience and recommendations are not counted against you. They are locked until you build something, and the tool says so instead of handing you a bad grade.
+**1. Score out of 100.** Every section checked against a clear test. If a section is missing from what you shared, the kit asks for it before scoring, instead of guessing. If you have no job yet, the kit tells you which low scores are expected at your stage and the one fix that unlocks them.
 
 **2. Interview, 15 minutes.** Your target role, two real numbers from your work, one thing you have written, one link. Saved as a file you keep.
 

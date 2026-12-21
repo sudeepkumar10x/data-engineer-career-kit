@@ -12,7 +12,7 @@ A free Claude plugin for data engineers, analytics engineers and anyone moving i
 ### 🆓 Any Claude plan, Free included
 
 1. In Claude, open **Settings > Capabilities** and turn on **Code execution and file creation**.
-2. Download [`dist/data-engineer-career-kit-v0.4.2.zip`](dist/data-engineer-career-kit-v0.4.2.zip) from this repository.
+2. Download [`dist/data-engineer-career-kit-v0.4.3.zip`](dist/data-engineer-career-kit-v0.4.3.zip) from this repository.
 3. Open **Customize > Plugins**, click **Add**, then **Upload plugin**, and pick the zip.
 
 ### 🔄 Get updates automatically

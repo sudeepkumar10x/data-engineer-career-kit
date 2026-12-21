@@ -1,6 +1,6 @@
 {
   "name": "data-engineer-career-kit",
-  "version": "0.4.2",
+  "version": "0.4.3",
   "description": "Two skills for data engineers and career switchers: a LinkedIn profile optimizer that scores and rewrites your profile section by section, and a resume writer that builds an ATS-friendly resume tailored to one job post. Both pick 2-3 core keywords for your target role, read one context file you keep, and never invent a number you cannot back up.",
   "author": {
     "name": "Sudeep Kumar",
