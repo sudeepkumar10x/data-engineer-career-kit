@@ -9,6 +9,16 @@ Both read the same context file, so your resume and your profile never disagree.
 
 Most profile advice stops at "add more keywords". This asks you the right questions first, pulls the real numbers out of your work, learns how you write so the result does not sound like a robot, and refuses to make up a single number you cannot back up in an interview.
 
+## Install
+
+In Claude Code:
+
+```
+/plugin install data-engineer-career-kit --marketplace sudeepkumar10x/data-engineer-career-kit
+```
+
+In Claude chat or Cowork, open **Customize > Plugins > Add > Add marketplace**, enter `sudeepkumar10x/data-engineer-career-kit`, then add **data-engineer-career-kit**.
+
 ## Start here
 
 Paste this into Claude, with your profile text after it:
