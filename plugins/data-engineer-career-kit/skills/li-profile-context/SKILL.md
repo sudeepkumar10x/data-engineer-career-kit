@@ -47,7 +47,8 @@ Ask first. It decides what counts as relevant everywhere else.
 - Market and the metro they can actually work in or relocate to
 - Company type: product, services or consulting, startup, enterprise, any
 - Switching into data, or already in it
-- Ask them to paste 2-3 job posts they want
+- Employed now, and whether the search is quiet: if their employer or colleagues must not know, record it, because it decides whether any "open to" line goes on the profile
+- Ask them to paste 2-3 job posts they want, before any core keyword is suggested
 
 From the job posts, pull the repeated tools, the exact job titles, the years asked for, and the phrases that appear in all of them. Those beat any generic keyword list. From them, suggest 2 to 3 core keywords (the exact job title plus the 1 or 2 tools asked for most), let them confirm, and save them as Core keywords in the file.
 

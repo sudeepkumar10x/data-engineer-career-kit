@@ -17,6 +17,8 @@ Paste this into Claude, with your profile text after it:
 
 Or attach the PDF: on a desktop browser open your own profile, click **More** (or the three-dot menu under your photo), then **Save to PDF**. That option is not in the mobile app.
 
+The PDF leaves out Featured, Projects, Recommendations and most of your Skills, so paste those too, or send screenshots. Have 2 or 3 job posts you would apply to ready as well: your keywords come from them.
+
 You get a score and the three highest-value fixes straight away, no form to fill in first.
 
 ## What you can ask for

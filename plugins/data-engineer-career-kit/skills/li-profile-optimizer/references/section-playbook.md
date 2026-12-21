@@ -24,7 +24,7 @@ Lead with the title. LinkedIn search weighs the headline heavily, and the title 
 
 - `Data Engineer | Snowflake, dbt, Airflow | Building pipelines that cut reporting lag from days to hours`
 - `Analytics Engineer | Turning raw events into models analysts trust | dbt, BigQuery, SQL`
-- Switching in: `Data Engineer | [n] years of SQL reporting in [industry] | Python, Airflow, dbt | Open to DE roles`
+- Switching in: `Data Engineer | [n] years of SQL reporting in [industry] | Python, Airflow, dbt | Open to DE roles` (only if their employer may see it; for a quiet search, drop "Open to DE roles")
 
 **Cut these**: "aspiring", "passionate", "seeking opportunities", "hard-working", long chains of "Ex-", rows of emoji, anything that does not help a search.
 
@@ -43,7 +43,7 @@ Shape: **opening line, then the story, then proof, then the stack, then one call
 - **Story**: 3-5 short paragraphs, first person, short lines with blank lines between them. LinkedIn renders long blocks badly on a phone.
 - **Proof**: the two or three numbers they are proudest of.
 - **Stack**: one plain stack line, keyword-rich but readable. Take the keywords from the job posts they are aiming for, and use only the ones that are true.
-- **What they want next**: one line naming the role they are aiming for.
+- **What they want next**: one line naming the role they are aiming for. **Check first if they are employed.** Colleagues and their manager can read the profile, so a line like "Open to Data Architect roles" tells their employer they are looking. If the search is quiet, leave this line out, and put the aim in job-seeking preferences instead. Ask; never decide for them.
 - **Call to action**: one. "DM me about DE roles" or an email address. Not three options.
 - **One human line (optional)**: a short line on a hobby or how they spend free time, near the end, if they are comfortable. It makes the profile read like a person and gives an interviewer an easy opener.
 

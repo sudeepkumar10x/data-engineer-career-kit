@@ -52,7 +52,7 @@ Never write final profile copy with no voice and no target role. That is how out
 
 **A. Pasted text**, section by section. The default. Slowest to supply, most accurate.
 
-**B. LinkedIn PDF export.** On a desktop browser, open their own profile, then "More" (or the three-dot menu under the photo) and "Save to PDF". Not available in the mobile app. Complete for text; drops the banner and all settings.
+**B. LinkedIn PDF export.** On a desktop browser, open their own profile, then "More" (or the three-dot menu under the photo) and "Save to PDF". Not available in the mobile app. The PDF is **not** the whole profile: it has the headline, About, experience, education, certificates and only the top few skills. It leaves out Featured, Projects, Recommendations, the full Skills list, the photo, the banner and all settings. So in the same reply that confirms the PDF arrived, ask them to paste those sections or send screenshots, and score only what you have until they do.
 
 **C. Screenshots.** Good for the banner and layout, poor for long text.
 
@@ -83,11 +83,11 @@ Say once: a profile is one input. It cannot create demand that is not there. Mar
 
 Read `references/keyword-bank.md`.
 
-**Pick 2 to 3 core keywords first.** If the target role is not known, ask for it, with options. Then suggest the core keywords: the exact job title a recruiter types, plus the 1 or 2 tools their target job posts ask for most. For an AWS Data Engineer: `AWS Data Engineer`, `AWS Glue`, `Redshift`. Show them and let them confirm or swap before you use them.
+**Pick 2 to 3 core keywords first, from job posts.** If the target role is not known, ask for it, with options. Then, before suggesting any keyword, ask them to paste 2 or 3 job posts they would apply to (or let them skip and use the bank). Suggest the core keywords only after that: the exact job title a recruiter types, plus the 1 or 2 tools their target job posts ask for most. For an AWS Data Engineer: `AWS Data Engineer`, `AWS Glue`, `Redshift`. Show them and let them confirm or swap before you use them.
 
 One profile aims at one target role. LinkedIn is not an ATS, but recruiter search ranks on keywords, so the core keywords should be visible several times: headline (job title first), About (opening lines and stack), experience (several bullets, and the role title only if it is their real title; never rename a job to add a keyword), skills (pinned in top skills), and Featured or project titles.
 
-Use the bank for their level to fill in around the core keywords, and let their own target job posts override it. Save the confirmed core keywords in their context file.
+Use the bank for their level to fill in around the core keywords, and let their own target job posts override it. If job posts arrive after the keywords were confirmed, compare them and ask once whether to swap any keyword the posts do not use (for example "Databricks" in the posts against "Azure Databricks" in the keywords). Save the confirmed core keywords in their context file.
 
 Never stuff. A keyword that does not fit a real sentence does not go in, and a keyword they cannot discuss for two minutes in an interview does not go in at all.
 
