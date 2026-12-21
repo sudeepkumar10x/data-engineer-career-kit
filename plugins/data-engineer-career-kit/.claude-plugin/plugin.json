@@ -19,5 +19,6 @@
     "ats",
     "resume-writing"
   ],
-  "displayName": "Data Engineer Career Kit"
+  "displayName": "Data Engineer Career Kit",
+  "icon": ".claude-plugin/icon.png"
 }
