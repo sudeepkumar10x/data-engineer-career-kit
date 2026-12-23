@@ -88,6 +88,8 @@ Works better if:
 
 Claude never edits your LinkedIn, saves a change or posts anything. You paste the copy in yourself.
 
+Privacy: the kit has no server and sends your data nowhere. See [PRIVACY.md](PRIVACY.md).
+
 ## Your resume
 
 Say "write my resume" and paste the job post. The resume writer picks 2 to 3 core keywords from the post, takes only the parts of your experience that match it, and writes a plain one-column resume an ATS can read: summary, skills, experience, projects, certifications. It tells you which skills the post asks for that you do not have, and never adds them for you.
