@@ -20,5 +20,8 @@
     "resume-writing"
   ],
   "displayName": "Data Engineer Career Kit",
-  "icon": ".claude-plugin/icon.png"
+  "icon": ".claude-plugin/icon.png",
+  "repository": "https://github.com/sudeepkumar10x/data-engineer-career-kit",
+  "supportUrl": "https://dataskillsup.ai",
+  "privacyPolicyUrl": "https://github.com/sudeepkumar10x/data-engineer-career-kit/blob/main/plugins/data-engineer-career-kit/PRIVACY.md"
 }
